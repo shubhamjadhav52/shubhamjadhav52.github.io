@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shubham Jadhav, Data Analyst</title>
+<meta name="claude:search" content="Portfolio website of Shubham Jadhav, a data analyst. It shows dashboard projects, skills, experience, education and contact links on a dark, animated page.">
+<meta name="description" content="Shubham Jadhav, Data Analyst: SQL, Python, Power BI and Excel projects.">
+<style>
+:root{--bg:#070b18;--bg2:#0d1428;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.11);--text:#e8edfb;--mute:#9aa6c6;--a:#2ee6c5;--b:#8b7bff;--g:linear-gradient(100deg,var(--a),var(--b));color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+a{color:var(--a);text-decoration:none}
+:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:28px}
+h2::after{content:"";display:block;width:64px;height:4px;border-radius:4px;background:var(--g);margin-top:12px}
+section{padding:72px 0;position:relative}
+.glass{background:var(--card);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(10px)}
+.grad{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--g);z-index:20}
+nav{position:sticky;top:0;z-index:10;background:rgba(7,11,24,.78);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:20px;align-items:center;height:60px}
+nav b{margin-right:auto;font-size:1.1rem}
+nav a{color:var(--mute);font-size:.92rem}
+nav a:hover,nav a.on{color:var(--text)}
+@media(max-width:640px){nav .wrap{gap:14px}nav .x{display:none}}
+</style>
+<div id="bar"></div>
+<nav><div class="wrap"><b class="grad">SJ</b><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience" class="x">Experience</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+header{position:relative;min-height:600px;display:flex;align-items:center;overflow:hidden;padding:80px 0}
+#net{position:absolute;inset:0;width:100%;height:100%}
+.blob{position:absolute;width:420px;height:420px;border-radius:50%;filter:blur(100px);opacity:.28;animation:float 12s ease-in-out infinite alternate}
+@keyframes float{to{transform:translate(60px,40px) scale(1.15)}}
+header .wrap{position:relative;width:100%;display:flex;align-items:center;justify-content:space-between;gap:40px}
+.photo{flex:none;width:clamp(180px,28vw,320px);aspect-ratio:1;border-radius:50%;padding:6px;position:relative;animation:bob 5s ease-in-out infinite alternate}
+.photo::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(var(--a),var(--b),var(--a));animation:spin 6s linear infinite;box-shadow:0 0 60px rgba(139,123,255,.45)}
+.photo img{position:relative;width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;border:5px solid var(--bg)}
+@keyframes spin{to{rotate:1turn}}
+@keyframes bob{to{translate:0 -14px}}
+@media(max-width:800px){header .wrap{flex-direction:column-reverse;align-items:flex-start;gap:28px}.photo{align-self:center}}
+h1{font-size:clamp(2.7rem,9vw,5.6rem);font-weight:800;margin:10px 0}
+h1 span{background-size:200% auto;animation:shine 5s linear infinite alternate}
+@keyframes shine{to{background-position:200% center}}
+.role{font-size:clamp(1.2rem,3.5vw,1.8rem);min-height:2em;font-weight:600}
+.role i{font-style:normal;border-right:2px solid var(--a);padding-right:3px;animation:blink .9s step-end infinite}
+@keyframes blink{50%{border-color:transparent}}
+.lead{max-width:560px;color:var(--mute);margin:8px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{padding:12px 22px;border-radius:50px;border:1px solid var(--line);color:var(--text);font-weight:600;transition:transform .25s,box-shadow .25s;background:var(--card);cursor:pointer;font-family:inherit;font-size:.95rem}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(46,230,197,.22)}
+.btn.main{background:var(--g);color:#050813;border:0}
+</style>
+<header>
+<div class="blob" style="background:var(--a);top:-120px;left:-100px"></div><div class="blob" style="background:var(--b);bottom:-140px;right:-80px"></div>
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="wrap">
+<div>
+<p style="color:var(--a)">Hello, I'm</p>
+<h1><span class="grad">Shubham Jadhav</span></h1>
+<p class="role" aria-label="Data Analyst"><i id="type">Data Analyst</i></p>
+<p style="color:var(--mute);margin-top:6px">Mumbai / Pune · Open to relocating anywhere</p>
+<p class="lead">I turn raw business data into clear dashboards and decisions using SQL, Python, Power BI and Excel.</p>
+<div class="btns"><a class="btn main" href="#projects">View my projects</a><a class="btn" href="Shubham-Jadhav-Resume.pdf" download id="resume">Download resume</a><a class="btn" href="https://github.com/shubhamjadhav52" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/shubham-jadhav19440" target="_blank" rel="noopener">LinkedIn</a></div>
+</div>
+<div class="photo"><img src="img/profile.webp" alt="Portrait of Shubham Jadhav" width="640" height="640"></div>
+</div>
+</header>
+
+<style>
+.two{display:grid;grid-template-columns:1.5fr 1fr;gap:24px}
+.pad{padding:26px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stat{padding:18px}.stat strong{display:block;font-size:2rem;line-height:1.2}.stat small{color:var(--mute)}
+@media(max-width:800px){.two{grid-template-columns:1fr}}
+</style>
+<section id="about"><div class="wrap"><h2 class="rv">About me</h2><div class="two">
+<div class="glass pad rv"><p>I'm a B.Sc. Computer Science graduate focused on data cleaning, exploratory analysis, dashboards and KPI reporting.</p><p style="margin-top:14px;color:var(--mute)">I currently work as a Graduate Engineer Trainee at Vijay Transtech, handling operational reporting, technical documentation and Excel-based cost analysis. I'm looking for an entry-level Data Analyst role.</p></div>
+<div class="stats">
+<div class="glass stat rv"><strong class="grad" data-n="5">5</strong><small>analytics projects</small></div>
+<div class="glass stat rv"><strong class="grad" data-n="77660">77,660</strong><small>e-commerce orders analysed</small></div>
+<div class="glass stat rv"><strong class="grad" data-n="8000">8,000</strong><small>SaaS users studied</small></div>
+<div class="glass stat rv"><strong class="grad" data-n="5.26" data-d="2" data-s="M">5.26M</strong><small>sensor rows cleaned</small></div>
+</div></div></div></section>
+
+<style>
+.proj{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;padding:22px;margin-bottom:28px;transition:border-color .3s,box-shadow .3s,transform .2s}
+.proj:hover{border-color:rgba(46,230,197,.55);box-shadow:0 20px 60px rgba(46,230,197,.14)}
+.proj:nth-of-type(even) .shot{order:2}
+.shot{border:0;padding:0;background:none;cursor:zoom-in;overflow:hidden;border-radius:12px;align-self:center;aspect-ratio:16/9}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:left top;display:block;transition:transform .6s}
+.shot:hover img{transform:scale(1.09)}
+.proj h3{font-size:1.45rem;margin-bottom:6px}
+.q{color:var(--mute);margin-bottom:12px}
+.proj ul{padding-left:18px;margin-bottom:14px}.proj li{margin-bottom:6px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tags span{font-size:.8rem;border:1px solid var(--line);border-radius:30px;padding:3px 11px;color:var(--mute)}
+.note{color:var(--mute);font-size:.9rem;margin:-14px 0 26px}
+@media(max-width:800px){.proj{grid-template-columns:1fr}.proj:nth-of-type(even) .shot{order:0}}
+</style>
+<section id="projects"><div class="wrap"><h2 class="rv">Projects</h2>
+<p class="note">Projects with a GitHub link use synthetic data, so the figures show my method rather than real business results. Select a dashboard to enlarge it.</p>
+
+<article class="glass proj rv">
+<button class="shot" aria-label="Enlarge e-commerce dashboard"><img src="img/ecommerce.webp" alt="E-commerce sales overview dashboard in Power BI"></button>
+<div><h3>E-commerce Sales &amp; Customer Analytics</h3><p class="q">Which customers and categories drive sales and profit?</p>
+<ul><li>INR 270.2M net sales at a 23.25% margin on delivered orders</li><li>Champions, about 17% of buying customers, bring about 55% of net sales</li><li>Electronics leads in sales, Fashion in profit</li></ul>
+<div class="tags"><span>SQL</span><span>Python</span><span>MySQL</span><span>Power BI</span><span>RFM</span></div>
+<a class="btn" href="https://github.com/shubhamjadhav52/ecommerce-sales-analytics" target="_blank" rel="noopener">View on GitHub</a></div></article>
+
+<article class="glass proj rv">
+<button class="shot" aria-label="Enlarge banking dashboard"><img src="img/banking.webp" alt="Bank loan risk dashboard in Power BI"></button>
+<div><h3>Banking &amp; Financial Risk Analytics</h3><p class="q">Which borrowers default more often?</p>
+<ul><li>High-risk borrowers: about 30% of loans but 54% of defaults</li><li>Default rate of 23.6% for high risk against 5.1% for low risk</li><li>Suggested extra checks for credit scores below 620 or loans above three years of income</li></ul>
+<div class="tags"><span>SQL</span><span>Python</span><span>Pandas</span><span>Power BI</span></div>
+<a class="btn" href="https://github.com/shubhamjadhav52/Banking-Financial-Risk-Analytics" target="_blank" rel="noopener">View on GitHub</a></div></article>
+
+<article class="glass proj rv">
+<button class="shot" aria-label="Enlarge SaaS dashboard"><img src="img/saas.webp" alt="SaaS revenue dashboard in Power BI"></button>
+<div><h3>SaaS Product &amp; Customer Behaviour Analytics</h3><p class="q">Who churns, and how well are customers retained?</p>
+<ul><li>Churn of 61.9% on Basic against 26.8% on Business</li><li>Retention of 92.1% after 1 month and 42.2% after 12</li><li>Ad-sourced users churned most (59.9%), referrals least (42.0%)</li></ul>
+<div class="tags"><span>SQL</span><span>Pandas</span><span>Cohorts</span><span>Power BI</span></div>
+<a class="btn" href="https://github.com/shubhamjadhav52/SaaS-Customer-Analytics" target="_blank" rel="noopener">View on GitHub</a></div></article>
+
+<article class="glass proj rv">
+<button class="shot" aria-label="Enlarge AHU dashboard"><img src="img/ahu.webp" alt="AHU predictive maintenance dashboard in Power BI"></button>
+<div><h3>Industrial Operations &amp; Predictive Maintenance</h3><p class="q">Which air handling unit is developing a fault?</p>
+<ul><li>Cleaned 5.26M simulated sensor rows from 10 AHUs</li><li>84.2% precision and 83.5% recall on test data</li><li>Detects faults once symptoms begin; it does not warn before that</li></ul>
+<div class="tags"><span>Python</span><span>MySQL</span><span>scikit-learn</span><span>Power BI</span></div>
+<a class="btn" href="https://github.com/shubhamjadhav52/AHU-Predictive-Maintenance-Analytics" target="_blank" rel="noopener">View on GitHub</a></div></article>
+
+<article class="glass pad rv"><h3>Supply Chain &amp; Inventory Performance</h3><p class="q">Inventory turnover, stockout rates, supplier delivery performance and slow-moving products.</p><div class="tags" style="margin:0"><span>SQL</span><span>Python</span><span>Excel</span><span>Power BI</span></div></article>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.sk{padding:22px}.sk h3{margin-bottom:14px;font-size:1.1rem}
+.sk .tags{margin:0}.sk .tags span{color:var(--text);transition:.25s}
+.sk .tags span:hover{background:var(--g);color:#050813;transform:translateY(-3px)}
+</style>
+<section id="skills"><div class="wrap"><h2 class="rv">Skills</h2><div class="grid">
+<div class="glass sk rv"><h3>Programming</h3><div class="tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>SQL joins</span><span>CTEs</span><span>CASE WHEN</span><span>Subqueries (basic)</span><span>Window functions (basic)</span></div></div>
+<div class="glass sk rv"><h3>Business intelligence</h3><div class="tags"><span>Power BI</span><span>Power Query</span><span>DAX</span><span>Data modelling</span><span>Dashboards</span><span>Tableau</span></div></div>
+<div class="glass sk rv"><h3>Advanced Excel</h3><div class="tags"><span>Pivot tables</span><span>Pivot charts</span><span>XLOOKUP</span><span>VLOOKUP</span><span>INDEX-MATCH</span><span>SUMIFS</span><span>COUNTIFS</span><span>Conditional formatting</span><span>Data validation</span></div></div>
+<div class="glass sk rv"><h3>Analytics</h3><div class="tags"><span>Data cleaning</span><span>EDA</span><span>Statistics</span><span>KPI reporting</span><span>Segmentation</span><span>Trend analysis</span></div></div>
+<div class="glass sk rv"><h3>Database and tools</h3><div class="tags"><span>MySQL</span><span>MySQL Workbench</span><span>Jupyter</span><span>VS Code</span><span>Git</span><span>GitHub</span></div></div>
+</div></div></section>
+
+<style>
+.line{border-left:2px solid var(--b);padding-left:26px;display:grid;gap:22px}
+.item{position:relative}.item::before{content:"";position:absolute;left:-34px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--a);box-shadow:0 0 0 6px rgba(46,230,197,.15)}
+.item ul{padding-left:18px;margin-top:10px}.item small{color:var(--a)}
+</style>
+<section id="experience"><div class="wrap"><h2 class="rv">Experience and education</h2><div class="line">
+<div class="glass pad item rv"><small>September 2026 – Present</small><h3>Graduate Engineer Trainee, Vijay Transtech Pvt. Ltd.</h3><ul><li>Prepare and maintain project cost sheets, commercial offer sheets and operational records in Advanced Excel</li><li>Verify, organize and update project information in company software</li><li>Create AHU graphics screens and write BMS/EMS control logic</li><li>Verify technical data and I/O points during testing and commissioning</li><li>Coordinate with clients and technical teams to resolve issues</li></ul></div>
+<div class="glass pad item rv"><small>June 2025 – May 2026</small><h3>Data Analyst Certification Program, IT Vedant</h3><p>Also: Advanced Excel, SQL Mastery, Power BI &amp; Tableau Essentials, Python and NumPy Analysis.</p></div>
+<div class="glass pad item rv"><small>June 2022 – March 2025</small><h3>B.Sc. Computer Science</h3><p>Vivekanand Education Society of Arts, Commerce and Science, Chembur. CGPA 7.09.</p></div>
+<div class="glass pad item rv"><small>June 2021 – March 2022</small><h3>HSC (12th)</h3><p>Smt. Chandibai Himathmal Mansukhani College. 63%.</p></div>
+<div class="glass pad item rv"><small>June 2019 – March 2020</small><h3>SSC (10th)</h3><p>St. Anthony Convent Higher Secondary School. 82%.</p></div>
+</div></div></section>
+
+<style>
+.cta{text-align:center;padding:48px 22px}.cta h2::after{margin-inline:auto}.cta h2{margin-bottom:16px}
+.cta .btns{justify-content:center;margin-top:22px}
+footer{text-align:center;color:var(--mute);padding:28px;font-size:.85rem}
+#box{position:fixed;inset:0;background:rgba(3,5,12,.93);display:none;z-index:30;place-items:center;padding:16px;cursor:zoom-out}
+#box.on{display:grid}#box img{max-width:100%;max-height:90vh;border-radius:10px}
+</style>
+<section id="contact"><div class="wrap"><div class="glass cta rv"><h2>Let's work together</h2><p>I'm open to entry-level Data Analyst roles. Based in Mumbai / Pune and open to relocating anywhere.</p><p style="margin-top:10px;overflow-wrap:anywhere"><a href="mailto:shubhamjadhav19440@gmail.com">shubhamjadhav19440@gmail.com</a></p>
+<div class="btns"><button class="btn main" id="copy">Copy email</button><a class="btn" href="https://www.linkedin.com/in/shubham-jadhav19440" target="_blank" rel="noopener">LinkedIn</a></div></div></div></section>
+<footer>© 2026 Shubham Jadhav</footer>
+<div id="box" role="dialog" aria-label="Dashboard preview"><img alt=""></div>
+
+<script>
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,$=s=>document.querySelector(s),all=s=>document.querySelectorAll(s);
+const onScroll=()=>{const h=document.documentElement;$('#bar').style.width=h.scrollTop/(h.scrollHeight-h.clientHeight)*100+'%';let id='';all('section').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)id=s.id});all('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+id))};
+addEventListener('scroll',onScroll,{passive:true});
+$('#copy').onclick=async e=>{try{await navigator.clipboard.writeText('shubhamjadhav19440@gmail.com');e.target.textContent='Email copied'}catch{e.target.textContent='Select the address above'}};
+const box=$('#box');all('.shot').forEach(b=>b.onclick=()=>{const i=b.querySelector('img');box.firstElementChild.src=i.src;box.firstElementChild.alt=i.alt;box.classList.add('on')});
+box.onclick=()=>box.classList.remove('on');addEventListener('keydown',e=>e.key==='Escape'&&box.classList.remove('on'));
+if(!calm&&'IntersectionObserver'in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const t=e.target;
+  if(t.animate&&t.matches('.rv'))t.animate([{opacity:0,translate:'0 40px'},{opacity:1,translate:'0 0'}],{duration:800,easing:'cubic-bezier(.2,.7,.2,1)'});
+  const n=t.querySelector('[data-n]');if(n){const to=+n.dataset.n,d=+(n.dataset.d||0),s=n.dataset.s||'',t0=performance.now();const step=now=>{const p=Math.min((now-t0)/1500,1);n.textContent=(to*(1-(1-p)**3)).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})+s;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
+ }),{threshold:.08});
+ all('.rv').forEach(el=>io.observe(el));
+ const words=['Data Analyst','SQL Query Writer','Power BI Dashboard Builder','Python Data Explorer'],el=$('#type');let w=0,c=words[0].length,dir=-1;
+ const tick=()=>{c+=dir;el.textContent=words[w].slice(0,c)||'\u200b';let wait=dir>0?80:40;if(dir>0&&c===words[w].length){dir=-1;wait=1600}else if(dir<0&&c===0){dir=1;w=(w+1)%words.length;wait=300}setTimeout(tick,wait)};setTimeout(tick,1800);
+ if(matchMedia('(hover:hover)').matches)all('.proj').forEach(p=>{p.onmousemove=e=>{const r=p.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;p.style.transform=`perspective(1200px) rotateY(${x*4}deg) rotateX(${-y*4}deg)`};p.onmouseleave=()=>p.style.transform=''});
+}
+const cv=$('#net'),g=cv.getContext('2d');let W,H,pts=[],m={x:-999,y:-999},seen=true;
+const size=()=>{const r=cv.getBoundingClientRect();W=cv.width=r.width;H=cv.height=r.height;pts=Array.from({length:Math.min(90,W*H/11000|0)},()=>({x:Math.random()*W,y:Math.random()*H,u:(Math.random()-.5)*.5,v:(Math.random()-.5)*.5}));if(calm)draw()};
+function draw(){g.clearRect(0,0,W,H);pts.forEach((p,i)=>{p.x+=p.u;p.y+=p.v;if(p.x<0||p.x>W)p.u*=-1;if(p.y<0||p.y>H)p.v*=-1;g.fillStyle='rgba(46,230,197,.7)';g.beginPath();g.arc(p.x,p.y,1.7,0,7);g.fill();
+ for(const q of[...pts.slice(i+1),m]){const d=Math.hypot(p.x-q.x,p.y-q.y);if(d<125){g.strokeStyle=`rgba(139,123,255,${(1-d/125)*.45})`;g.beginPath();g.moveTo(p.x,p.y);g.lineTo(q.x,q.y);g.stroke()}}})}
+addEventListener('resize',()=>{if(cv.getBoundingClientRect().width!==W)size()});
+cv.parentElement.onmousemove=e=>{const r=cv.getBoundingClientRect();m={x:e.clientX-r.left,y:e.clientY-r.top}};
+new IntersectionObserver(e=>seen=e[0].isIntersecting).observe(cv);
+size();if(!calm)(function loop(){if(seen)draw();requestAnimationFrame(loop)})();
+</script>
+</body>
+</html>
